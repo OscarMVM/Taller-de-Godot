@@ -1,0 +1,123 @@
+[gd_scene load_steps=25 format=3 uid="uid://c2f4my4dpnpbh"]
+
+[ext_resource type="Script" path="res://scenes/player.gd" id="1_c56gy"]
+[ext_resource type="Texture2D" uid="uid://dwimajv035cuf" path="res://art/player/idle/fighter_Idle_0001.png" id="1_um62d"]
+[ext_resource type="Texture2D" uid="uid://b3yq1tb32yqc8" path="res://art/player/idle/fighter_Idle_0002.png" id="2_tb216"]
+[ext_resource type="Texture2D" uid="uid://dcvic4x1tx28x" path="res://art/player/idle/fighter_Idle_0003.png" id="3_jc2bv"]
+[ext_resource type="Texture2D" uid="uid://d4cao0xfq08bo" path="res://art/player/idle/fighter_Idle_0004.png" id="4_0lq75"]
+[ext_resource type="Texture2D" uid="uid://cx8lt6muqutqg" path="res://art/player/idle/fighter_Idle_0005.png" id="5_ysxej"]
+[ext_resource type="Texture2D" uid="uid://bks8yb7a1cjrs" path="res://art/player/idle/fighter_Idle_0006.png" id="6_xa25v"]
+[ext_resource type="Texture2D" uid="uid://bdj2tyo0ispv0" path="res://art/player/idle/fighter_Idle_0007.png" id="7_6dwj3"]
+[ext_resource type="Texture2D" uid="uid://dw6gxmewtgfxo" path="res://art/player/idle/fighter_Idle_0008.png" id="8_fd0dn"]
+[ext_resource type="Texture2D" uid="uid://insvwbbbveu8" path="res://art/player/jump/fighter_jump_0043.png" id="9_gy3jj"]
+[ext_resource type="Texture2D" uid="uid://df8n7jbhn0ukl" path="res://art/player/jump/fighter_jump_0044.png" id="10_mnxa8"]
+[ext_resource type="Texture2D" uid="uid://bnui708wrfkto" path="res://art/player/jump/fighter_jump_0045.png" id="11_47ti1"]
+[ext_resource type="Texture2D" uid="uid://clesbcrsvhc6" path="res://art/player/jump/fighter_jump_0046.png" id="12_8kyx4"]
+[ext_resource type="Texture2D" uid="uid://b1rcih56y2lcg" path="res://art/player/jump/fighter_jump_0047.png" id="13_gsumv"]
+[ext_resource type="Texture2D" uid="uid://con3338jjk4r2" path="res://art/player/run/fighter_run_0017.png" id="14_7jyap"]
+[ext_resource type="Texture2D" uid="uid://yrninuhil5fn" path="res://art/player/run/fighter_run_0018.png" id="15_7jobc"]
+[ext_resource type="Texture2D" uid="uid://qo4c5fmt72yv" path="res://art/player/run/fighter_run_0019.png" id="16_5m2fh"]
+[ext_resource type="Texture2D" uid="uid://o7gl32n7r156" path="res://art/player/run/fighter_run_0020.png" id="17_mp275"]
+[ext_resource type="Texture2D" uid="uid://d34ui3cuyka02" path="res://art/player/run/fighter_run_0021.png" id="18_vf6cc"]
+[ext_resource type="Texture2D" uid="uid://cycwwvytkiuv5" path="res://art/player/run/fighter_run_0022.png" id="19_cithf"]
+[ext_resource type="Texture2D" uid="uid://c5q6gexuctx6e" path="res://art/player/run/fighter_run_0023.png" id="20_n6fhq"]
+[ext_resource type="Texture2D" uid="uid://bn6ny8syvwh8s" path="res://art/player/run/fighter_run_0024.png" id="21_ac0kr"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n0k0b"]
+radius = 52.0
+height = 166.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_snut7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_um62d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tb216")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jc2bv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0lq75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ysxej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xa25v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6dwj3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fd0dn")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_gy3jj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_mnxa8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_47ti1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8kyx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_gsumv")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_7jyap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7jobc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_5m2fh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_mp275")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_vf6cc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_cithf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_n6fhq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ac0kr")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[node name="Player" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+script = ExtResource("1_c56gy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(-3, 44)
+shape = SubResource("CapsuleShape2D_n0k0b")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D"]
+sprite_frames = SubResource("SpriteFrames_snut7")
+animation = &"idle"
+frame_progress = 0.221644

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cfas8twcvuqr6"
+path="res://.godot/imported/Enalye - Touhou Jam Jams - 10 Du songe au rêve.mp3-2bc2c080be2bd666d1f4ecf051f1e0eb.mp3str"
+
+[deps]
+
+source_file="res://art/Enalye - Touhou Jam Jams - 10 Du songe au rêve.mp3"
+dest_files=["res://.godot/imported/Enalye - Touhou Jam Jams - 10 Du songe au rêve.mp3-2bc2c080be2bd666d1f4ecf051f1e0eb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
